@@ -1,0 +1,174 @@
+/* Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #1c1c1c;
+  color: #eee;
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  background-color: #111;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  font-size: 1.8rem;
+  color: #ff3c3c;
+}
+
+nav a {
+  color: #eee;
+  text-decoration: none;
+  margin-left: 1.5rem;
+  font-weight: 600;
+  transition: color 0.3s;
+  cursor: pointer;
+}
+
+nav a:hover, nav a.active {
+  color: #ff3c3c;
+}
+
+main {
+  flex-grow: 1;
+  padding: 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+  width: 90%;
+}
+
+.section {
+  display: none;
+}
+
+.section.active {
+  display: block;
+}
+
+.movie-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+.movie-card {
+  background-color: #222;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgb(255 60 60 / 0.3);
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.movie-card:hover {
+  transform: scale(1.05);
+}
+
+.movie-card img {
+  width: 100%;
+  height: 270px;
+  object-fit: cover;
+}
+
+.movie-info {
+  padding: 1rem;
+}
+
+.movie-info h3 {
+  margin-bottom: 0.5rem;
+  font-size: 1.1rem;
+}
+
+.movie-info p {
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+  color: #ccc;
+}
+
+.stars {
+  font-size: 1.5rem;
+  color: #ccc;
+  user-select: none;
+}
+
+.stars span {
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.stars span.hover,
+.stars span.selected {
+  color: #ff3c3c;
+}
+
+form {
+  max-width: 500px;
+  margin-top: 1rem;
+  background-color: #222;
+  padding: 1rem 1.5rem;
+  border-radius: 8px;
+}
+
+form label {
+  display: block;
+  margin: 0.7rem 0 0.3rem;
+}
+
+form input[type="text"],
+form textarea,
+form select {
+  width: 100%;
+  padding: 0.5rem;
+  border-radius: 4px;
+  border: none;
+  font-size: 1rem;
+}
+
+form button {
+  margin-top: 1rem;
+  background-color: #ff3c3c;
+  color: #fff;
+  border: none;
+  padding: 0.7rem 1.2rem;
+  cursor: pointer;
+  font-weight: 700;
+  border-radius: 4px;
+  transition: background-color 0.3s;
+}
+
+form button:hover {
+  background-color: #cc2a2a;
+}
+
+#review-response {
+  margin-top: 1rem;
+  color: #4CAF50;
+  font-weight: bold;
+}
+
+.filter {
+  margin-bottom: 1rem;
+  color: #eee;
+}
+
+footer {
+  background-color: #111;
+  padding: 1rem 2rem;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #555;
+  margin-top: auto;
+}
